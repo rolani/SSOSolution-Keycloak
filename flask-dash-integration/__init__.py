@@ -7,7 +7,7 @@ USE_TEST_DB = strtobool(os.environ.get("TESTING", "True"))
 
 
 app = Flask(__name__)
-app.config["SECRET_KEY"] = "REMOVED"
+app.config["SECRET_KEY"] = os.environ["FLASK_SECRET_KEY"]
 app.config["OIDC_CLIENT_SECRETS"] = "./client.json"
 app.config["OIDC_ID_TOKEN_COOKIE_SECURE"] = False
 app.config["OIDC_REQUIRE_VERIFIED_EMAIL"] = True

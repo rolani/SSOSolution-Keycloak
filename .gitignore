@@ -1,0 +1,8 @@
+# real values stay out of git
+client.json
+.env
+secrets.yaml
+postgres-secrets.yaml
+*.key
+*.pem
+__pycache__/

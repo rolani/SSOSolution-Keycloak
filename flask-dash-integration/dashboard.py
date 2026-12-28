@@ -1,4 +1,6 @@
 # example of using keycloak authentication with flask and dash
+import os
+
 import dash
 import dash_bootstrap_components as dbc
 from flask_oidc import OpenIDConnect
@@ -16,7 +18,7 @@ keycloak_openid = KeycloakOpenID(
     server_url="http://keycloak.auth.com",
     client_id="flask-app",
     realm_name="myorg",
-    client_secret_key="REMOVED",
+    client_secret_key=os.environ["KEYCLOAK_CLIENT_SECRET"],
 )
 
 dash_app = dash.Dash(

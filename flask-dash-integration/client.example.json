@@ -3,7 +3,7 @@
         "issuer": "https://keycloak.auth.com/realms/myorg",
         "auth_uri": "https://keycloak.auth.com/realms/myorg/protocol/openid-connect/auth",
         "client_id": "flask-app",
-        "client_secret": "REMOVED",
+        "client_secret": "YOUR_CLIENT_SECRET",
         "redirect_uris": [
             "http://0.0.0.0:5000/dash/*"
         ],

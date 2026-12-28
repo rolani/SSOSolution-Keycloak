@@ -27,7 +27,6 @@ spec:
     metadata:
       annotations:
         checksum/configmap-env-vars: 6c0c6f9750aab2197c4d15978d1c106e39d62470147c9d34b22e820ad7aa2a42
-        checksum/secrets: 33b4d96fa493cc6c22d39ca29356f180c1dde5392adc5426361f362ed0f26cba
       labels:
         app.kubernetes.io/name: keycloak
         helm.sh/chart: keycloak-14.2.0
